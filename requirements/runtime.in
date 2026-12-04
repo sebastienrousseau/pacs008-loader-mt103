@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastian.rousseau@gmail.com>
+# SPDX-FileCopyrightText: 2026 Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 # The runtime dependency tree alone, hash-pinned. release.yml installs it
 # under the built wheel (--no-deps) for the SBOM, so the SBOM lists what a
@@ -7,3 +7,6 @@
 pacs008>=0.0.16,<1
 # GHSA-6q48-6c7w-9gw2: no affected certifi may resolve.
 certifi>=2026.10.23
+# GHSA-mf5v-w3w3-f6cg (CVE-2026-126360): opentelemetry-api <= 1.45.1,
+# which fastapi pulls in, must not resolve.
+opentelemetry-api>=1.45.2
