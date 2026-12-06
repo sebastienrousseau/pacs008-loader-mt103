@@ -20,6 +20,12 @@ suite; a `0.0.X` release of this package targets the `0.0.X` line of `pacs008`.
   ceilings, and a new check fails if either file goes missing.
 - The copy also catches up with the canonical one: the release-workflow
   check accepts a published GitHub release as well as a tag push.
+- Dependency updates folded from Dependabot (#28, #32, #36, #37):
+  certifi 2026.11.20 (floored in every `requirements/*.in` that names
+  it), ruff 0.17.6, hypothesis 6.170.29 and complexipy 9.0.0.
+  complexipy 9 scores cognitive complexity differently, so `compare()`
+  in `scripts/check_complexity.py` is split in two to stay within the
+  ceiling, and the baseline records `parse_mt103` at 25 (was 27).
 
 ### Security
 
