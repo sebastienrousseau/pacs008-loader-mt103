@@ -21,6 +21,13 @@ suite; a `0.0.X` release of this package targets the `0.0.X` line of `pacs008`.
 - The copy also catches up with the canonical one: the release-workflow
   check accepts a published GitHub release as well as a tag push.
 
+### Security
+
+- `requirements/audit.in` floors `filelock >= 4.3.0` and
+  `requirements/audit.txt` locks 4.3.3 (it pinned 4.2.4), so none of the
+  30 filelock advisories published on 2026-12-04 (GHSA-jcf5-mpj4-xfg8
+  and 29 others, all fixed in 4.3.0) can resolve. Only filelock moved.
+
 ## [0.0.16] - 2026-10-27
 
 Released in lockstep with `pacs008` 0.0.16. Python 3.10 is no longer
