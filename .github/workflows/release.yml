@@ -135,7 +135,7 @@ jobs:
       # The title is the project name and the bare version, never the tag
       # (pacs008-loader-mt103 0.0.X, not v0.0.X).
       - name: Create GitHub release
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
         with:
           name: pacs008-loader-mt103 ${{ steps.notes.outputs.version }}
           body_path: release_notes.md
